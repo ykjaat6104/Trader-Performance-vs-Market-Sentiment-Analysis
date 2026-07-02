@@ -1,0 +1,4 @@
+sentiment_broad,mean,std,count
+Fear,0.415,0.218,57
+Greed,0.369,0.277,37
+Neutral,0.261,0.307,8

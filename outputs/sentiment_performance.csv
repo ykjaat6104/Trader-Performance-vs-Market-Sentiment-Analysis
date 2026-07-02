@@ -1,0 +1,5 @@
+classification,avg_daily_pnl,median_daily_pnl,avg_win_rate,avg_trades,avg_volume,avg_long_ratio,avg_short_ratio
+Extreme Greed,35393.1,0.0,0.34,1392.4,7881354.05,0.53,0.26
+Fear,118800.61,19451.74,0.41,2821.61,17797083.61,0.36,0.46
+Greed,99675.52,35988.38,0.37,1134.03,3609489.75,0.34,0.29
+Neutral,19842.8,-0.42,0.26,892.62,2730404.29,0.34,0.38

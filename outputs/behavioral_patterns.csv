@@ -1,0 +1,4 @@
+sentiment_broad,long_pct,short_pct,open_pct,close_pct,avg_fee_rate,crossed_pct,avg_size,trade_count
+Fear,0.513,0.364,0.451,0.426,0.0,0.607,6307.412,160832
+Greed,0.332,0.303,0.319,0.313,0.0,0.582,3581.662,43251
+Neutral,0.253,0.587,0.463,0.376,0.004,0.799,3058.848,7141
