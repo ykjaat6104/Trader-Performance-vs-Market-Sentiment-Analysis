@@ -67,6 +67,16 @@ jupyter notebook data_analysis.ipynb
 ```
 Use the "Trader Env" kernel (registered via `ipykernel`).
 
+## Outputs Generated:
+1. **Fear/Greed Index**:
+   <img width="1507" height="591" alt="sentiment_timeline" src="https://github.com/user-attachments/assets/83df17b2-f7b3-40e2-a6f0-62c7cd39107e" />
+   
+2. **Trader Cluster & Archetype**:
+   <img width="2384" height="884" alt="trader_clusters" src="https://github.com/user-attachments/assets/77cb60f3-324a-4fca-abb0-dc15a7c49736" />
+
+3. **Coin Performance Heatmap**:
+   <img width="1665" height="1184" alt="coin_performance_heatmap" src="https://github.com/user-attachments/assets/2637880e-2504-4fb8-8f77-36999aef06b2" />
+
 ## Key Analyses Performed
 1. **Sentiment Performance**: How PnL, win rates, and trading volume vary by market sentiment (Fear, Neutral, Greed, Extreme Greed)
 2. **Behavioral Patterns**: Changes in long/short bias, trade frequency, position sizing based on sentiment
@@ -75,6 +85,14 @@ Use the "Trader Env" kernel (registered via `ipykernel`).
 5. **Predictive Modeling**: Random Forest + XGBoost to predict next-day PnL direction (Down/Flat/Up)
 6. **Strategy Recommendations**: Data-driven position sizing, long/short bias, execution quality filters, and coin selection per sentiment regime
 7. **Statistical Significance**: T-tests to validate performance differences between sentiment regimes
+
+## Live Dashboard
+1. **Sentiment Analysis**:
+   <img width="1920" height="1080" alt="Screenshot From 2026-07-02 21-23-15" src="https://github.com/user-attachments/assets/11bbb4dd-a006-4270-a929-df94fdaa368f" />
+   
+2. **Trader Archetype Strategies**:
+   <img width="1920" height="1080" alt="Screenshot From 2026-07-02 21-24-29" src="https://github.com/user-attachments/assets/49d561c8-cb7c-4230-99f8-9b251edb899c" />
+
 
 ## Data Description
 - **Fear/Greed Index**: Daily sentiment scores (0-100) with classifications: Extreme Fear, Fear, Neutral, Greed, Extreme Greed
